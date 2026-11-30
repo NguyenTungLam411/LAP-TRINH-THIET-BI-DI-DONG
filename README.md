@@ -12,6 +12,8 @@
 
 
 README – MOBILE APPLICATION SETUP GUIDE
+
+
 BƯỚC 1: TẢI ANDROID STUDIO
 
 Tải và cài đặt Android Studio từ trang chính thức:
@@ -29,16 +31,23 @@ https://adoptium.net/temurin/releases/?version=21
 Chọn phiên bản JDK 21 phù hợp với hệ điều hành Windows.
 Download file .msi.
 Chạy file MSI và hoàn tất quá trình cài đặt.
+
+
 BƯỚC 3: CÀI ĐẶT ANDROID STUDIO
+
+
 Mở thư mục Downloads.
 Chạy file Android Studio vừa tải.
 Làm theo hướng dẫn cài đặt.
 Chọn cài đặt Android SDK và các thành phần cần thiết.
+
+
 BƯỚC 4: SIGN IN
 
 Mở Android Studio và đăng nhập bằng Google Account nếu được yêu cầu.
 
 Hoàn tất quá trình thiết lập ban đầu.
+
 
 BƯỚC 5: DOWNLOAD SOURCE CODE
 
@@ -47,6 +56,7 @@ Clone hoặc download toàn bộ source code từ GitHub:
 https://github.com/NguyenTungLam411/LAP-TRINH-THIET-BI-DI-DONG
 
 Giải nén project và xác định thư mục DocTruyen.
+
 
 BƯỚC 6: BUILD PROJECT BẰNG COMMAND PROMPT
 
@@ -82,6 +92,7 @@ app\build\outputs\apk\debug\app-debug.apk
 BƯỚC 7: RESTART COMPUTER
 
 Khởi động lại máy tính để hoàn tất việc cập nhật môi trường và các thành phần vừa cài đặt.
+
 
 BƯỚC 8: REBUILD AND RUN APPLICATION
 Mở Android Studio.
