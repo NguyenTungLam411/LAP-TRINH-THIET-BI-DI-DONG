@@ -62,13 +62,13 @@ BƯỚC 6: BUILD PROJECT BẰNG COMMAND PROMPT
 
 Mở Command Prompt (CMD) và chạy lần lượt:
 
-1. Di chuyển đến thư mục project:
+6.1. Di chuyển đến thư mục project:
 
 cmd
 cd /d D:\BTL_IT18_DE07\DocTruyen
 
 
-2. Tạo file local.properties để khai báo Android SDK:
+6.2. Tạo file local.properties để khai báo Android SDK:
 
 cmd
 echo sdk.dir=C:\Users\lamnt\AppData\Local\Android\Sdk>local.properties
@@ -76,7 +76,7 @@ echo sdk.dir=C:\Users\lamnt\AppData\Local\Android\Sdk>local.properties
 
 Lưu ý: Thay lamnt bằng tên tài khoản Windows tương ứng trên máy tính của bạn.
 
-3. Build ứng dụng Android:
+6.3. Build ứng dụng Android:
 
 cmd
 gradlew.bat assembleDebug
