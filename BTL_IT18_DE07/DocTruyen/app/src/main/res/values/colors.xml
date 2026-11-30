@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="green_500">#2E8B57</color>
+    <color name="green_700">#1F6B42</color>
+    <color name="green_100">#D7EFE1</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="divider">#E0E0E0</color>
+    <color name="screen_bg">#FAFAFA</color>
+
+    <!-- Nền trang đọc -->
+    <color name="reader_light_bg">#FFFFFF</color>
+    <color name="reader_light_text">#212121</color>
+    <color name="reader_sepia_bg">#F4ECD8</color>
+    <color name="reader_sepia_text">#5B4636</color>
+    <color name="reader_dark_bg">#121212</color>
+    <color name="reader_dark_text">#C8C8C8</color>
+</resources>

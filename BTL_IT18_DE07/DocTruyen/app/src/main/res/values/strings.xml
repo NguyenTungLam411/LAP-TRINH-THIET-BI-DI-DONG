@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Đọc Truyện</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_library">Kho sách</string>
+    <string name="nav_bookshelf">Tủ sách</string>
+    <string name="nav_category">Danh mục</string>
+
+    <!-- Kho sách -->
+    <string name="section_newest">Truyện mới nhất</string>
+    <string name="section_popular">Truyện đọc nhiều</string>
+    <string name="section_featured">Truyện nổi bật</string>
+    <string name="see_more">Xem thêm …</string>
+    <string name="action_search">Tìm kiếm</string>
+
+    <!-- Danh mục -->
+    <string name="story_count">%d truyện</string>
+
+    <!-- Tủ sách -->
+    <string-array name="bookshelf_filters">
+        <item>Truyện yêu thích</item>
+        <item>Đang đọc</item>
+    </string-array>
+    <string name="bookshelf_empty_fav">Tủ sách trống.\nNhấn ♥ ở trang truyện để thêm truyện yêu thích.</string>
+    <string name="bookshelf_empty_reading">Bạn chưa đọc truyện nào.</string>
+    <string name="bookshelf_remove_title">Xoá khỏi tủ sách?</string>
+    <string name="bookshelf_remove_msg">Xoá \"%s\" khỏi danh sách này?</string>
+    <string name="remove">Xoá</string>
+    <string name="cancel">Huỷ</string>
+    <string name="removed">Đã xoá khỏi tủ sách</string>
+    <string name="undo">Hoàn tác</string>
+
+    <!-- Tìm kiếm -->
+    <string name="search_hint">Nhập tên truyện hoặc tác giả</string>
+    <string name="search_empty">Không tìm thấy truyện phù hợp</string>
+
+    <!-- Chi tiết -->
+    <string name="read">ĐỌC</string>
+    <string name="read_continue">ĐỌC TIẾP · Chương %d</string>
+    <string name="read_from_start">Đọc từ đầu</string>
+    <string name="reading_here">Đang đọc</string>
+    <string name="detail_title">Thông tin truyện</string>
+    <string name="status_rating">%1$s · ★ %2$.1f</string>
+    <string name="story_not_found">Không tìm thấy truyện</string>
+    <string name="author_fmt">Tác giả: %s</string>
+    <string name="category_fmt">Thể loại: %s</string>
+    <string name="chapters_fmt">%d chương</string>
+    <string name="views_fmt">%s lượt đọc</string>
+    <string name="intro">Giới thiệu</string>
+    <string name="chapter_list">Danh sách chương</string>
+    <string name="related">Truyện liên quan</string>
+    <string name="fav_added">Đã thêm vào tủ sách</string>
+    <string name="fav_removed">Đã bỏ khỏi tủ sách</string>
+    <string name="action_favorite">Yêu thích</string>
+    <string name="action_share">Chia sẻ</string>
+    <string name="share_text">Mời bạn đọc truyện \"%1$s\" của %2$s trên ứng dụng Đọc Truyện.\n\n%3$s</string>
+
+    <!-- Đọc -->
+    <string name="prev_chapter">Chương trước</string>
+    <string name="next_chapter">Chương sau</string>
+    <string name="toc">Mục lục</string>
+    <string name="reader_settings">Cài đặt đọc</string>
+    <string name="background">Màu nền</string>
+    <string name="bg_light">Sáng</string>
+    <string name="bg_sepia">Giấy cũ</string>
+    <string name="bg_dark">Tối</string>
+    <string name="first_chapter">Đây là chương đầu tiên</string>
+    <string name="last_chapter">Bạn đã đọc hết truyện</string>
+    <string name="chapter_progress">Chương %1$d/%2$d</string>
+    <string name="font_size_value">Cỡ chữ: %d</string>
+    <string name="close">Đóng</string>
+</resources>
