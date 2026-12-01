@@ -42,14 +42,8 @@ Làm theo hướng dẫn cài đặt.
 Chọn cài đặt Android SDK và các thành phần cần thiết.
 
 
-# BƯỚC 4: SIGN IN
+# BƯỚC 4 : DOWNLOAD TOÀN BỘ SOURCE CODE VỀ TỪ GITHUB
 
-Mở Android Studio và đăng nhập bằng Google Account nếu được yêu cầu.
-
-Hoàn tất quá trình thiết lập ban đầu.
-
-
-# BƯỚC 5: DOWNLOAD SOURCE CODE
 
 Clone hoặc download toàn bộ source code từ GitHub:
 
@@ -58,9 +52,20 @@ https://github.com/NguyenTungLam411/LAP-TRINH-THIET-BI-DI-DONG
 Giải nén project và xác định thư mục DocTruyen.
 
 
+
+
+# BƯỚC 5: SIGN IN
+
+Mở Android Studio và đăng nhập bằng Google Account nếu được yêu cầu.
+
+Hoàn tất quá trình thiết lập ban đầu.
+
+
 # BƯỚC 6: BUILD PROJECT BẰNG COMMAND PROMPT
 
 Mở Command Prompt (CMD) và chạy lần lượt:
+
+COMMANDS :
 
 # 6.1. Di chuyển đến thư mục project:
 
@@ -78,16 +83,23 @@ Lưu ý: Thay lamnt bằng tên tài khoản Windows tương ứng trên máy t�
 
 # 6.3. Build ứng dụng Android:
 
-cmd
 gradlew.bat assembleDebug
 
+# 6.4. Lệnh kiểm tra các thiết bị đang kết nối (lần 1):
 
-Chờ Gradle hoàn tất quá trình build.
+"C:\Users\lamnt\AppData\Local\Android\Sdk\platform-tools\adb.exe" devices
 
-Nếu build thành công, file APK thường được tạo tại:
 
-text
-app\build\outputs\apk\debug\app-debug.apk
+# 6. 5.Lệnh cài đặt file APK vào thiết bị (nếu có kết nối):
+
+"C:\Users\lamnt\AppData\Local\Android\Sdk\platform-tools\adb.exe" install -r D:\BTL_IT18_DE07\BTL_IT18_DE07\DocTruyen\app\build\outputs\apk\debug\app-debug.apk
+
+# 6.6 . Lệnh chạy thử nghiệm Monkey (kiểm thử tự động):
+"C:\Users\lamnt\AppData\Local\Android\Sdk\platform-tools\adb.exe" monkey -p com.example.doctruyen -c android.intent.category.LAUNCHER 1
+
+# 6. 7  .Lệnh kiểm tra các thiết bị đang kết nối (lần 2):
+"C:\Users\lamnt\AppData\Local\Android\Sdk\platform-tools\adb.exe" devices
+
 
 # BƯỚC 7: RESTART COMPUTER
 
