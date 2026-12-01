@@ -115,5 +115,8 @@ Nhấn Run ▶ để chạy ứng dụng.
 
 END OF SETUP GUIDE
 
+XEM CHI TIẾT ẢNH VỀ CÁC BƯỚC DEPLOYMENT TRONG FILE "MOBILE RUN GUIDE.rtf"
+
+
 Project: LAP-TRINH-THIET-BI-DI-DONG
 Application: DocTruyen
